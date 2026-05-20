@@ -1,0 +1,13 @@
+target/
+
+*.class
+*.jar
+
+*.properties
+
+.vscode/
+.idea/
+.claude/
+*.iml
+
+.DS_Store
